@@ -59,48 +59,125 @@
       "results": [
         {
           "name": "K-nearest neighbors (k=5)",
-          "accuracy": 52.41760885253789
+          "accuracy": 52.41760885253789,
+          "metrics": {
+            "accuracy": 52.41760885253789,
+            "precision": 42.68639489306772,
+            "recall": 25.47028142533333,
+            "f1": 26.824757069778215,
+            "balancedAccuracy": 25.47028142533333
+          }
         },
         {
           "name": "Random forest",
-          "accuracy": 51.67187875872023
+          "accuracy": 51.67187875872023,
+          "metrics": {
+            "accuracy": 51.67187875872023,
+            "precision": 21.25176777804803,
+            "recall": 19.275148411444448,
+            "f1": 17.758780368906653,
+            "balancedAccuracy": 19.275148411444448
+          }
         },
         {
           "name": "Decision tree",
-          "accuracy": 51.022371902814534
+          "accuracy": 51.022371902814534,
+          "metrics": {
+            "accuracy": 51.022371902814534,
+            "precision": 27.428967522469804,
+            "recall": 22.342239564490924,
+            "f1": 22.625753627042073,
+            "balancedAccuracy": 22.342239564490924
+          }
         },
         {
           "name": "Linear SVM",
-          "accuracy": 50.036083714216986
+          "accuracy": 50.036083714216986,
+          "metrics": {
+            "accuracy": 50.036083714216986,
+            "precision": 23.586760710777696,
+            "recall": 20.786918678493237,
+            "f1": 20.394813179217834,
+            "balancedAccuracy": 20.786918678493237
+          }
         },
         {
           "name": "K-nearest neighbors (k=3)",
-          "accuracy": 49.89174885734905
+          "accuracy": 49.89174885734905,
+          "metrics": {
+            "accuracy": 49.89174885734905,
+            "precision": 27.888354532926,
+            "recall": 26.422549710688838,
+            "f1": 26.61294528022048,
+            "balancedAccuracy": 26.422549710688838
+          }
         },
         {
           "name": "Logistic regression",
-          "accuracy": 49.21818619196536
+          "accuracy": 49.21818619196536,
+          "metrics": {
+            "accuracy": 49.21818619196536,
+            "precision": 30.06866554886735,
+            "recall": 22.69097961086672,
+            "f1": 23.82257581931538,
+            "balancedAccuracy": 22.69097961086672
+          }
         },
         {
           "name": "Majority baseline",
-          "accuracy": 45.03247534279529
+          "accuracy": 45.03247534279529,
+          "metrics": {
+            "accuracy": 45.03247534279529,
+            "precision": 6.4332107632564695,
+            "recall": 14.285714285714285,
+            "f1": 8.871407245930385,
+            "balancedAccuracy": 14.285714285714285
+          }
         },
         {
           "name": "Gaussian Naive Bayes",
-          "accuracy": 44.55135915323551
+          "accuracy": 44.55135915323551,
+          "metrics": {
+            "accuracy": 44.55135915323551,
+            "precision": 29.173522020164643,
+            "recall": 29.85926353565929,
+            "f1": 27.569326570871016,
+            "balancedAccuracy": 29.85926353565929
+          }
         },
         {
           "name": "AdaBoost (stumps)",
-          "accuracy": 38.681741640606205
+          "accuracy": 38.681741640606205,
+          "metrics": {
+            "accuracy": 38.681741640606205,
+            "precision": 19.1962033628399,
+            "recall": 21.74762369372637,
+            "f1": 19.74437677367786,
+            "balancedAccuracy": 21.74762369372637
+          }
         },
         {
           "name": "Nearest centroid",
-          "accuracy": 27.471734423863364
+          "accuracy": 27.471734423863364,
+          "metrics": {
+            "accuracy": 27.471734423863364,
+            "precision": 22.45705412925755,
+            "recall": 30.915999641338125,
+            "f1": 19.622878288602333,
+            "balancedAccuracy": 30.915999641338125
+          }
         }
       ],
       "bestModel": {
         "name": "K-nearest neighbors (k=5)",
-        "accuracy": 52.41760885253789
+        "accuracy": 52.41760885253789,
+        "metrics": {
+          "accuracy": 52.41760885253789,
+          "precision": 42.68639489306772,
+          "recall": 25.47028142533333,
+          "f1": 26.824757069778215,
+          "balancedAccuracy": 25.47028142533333
+        }
       }
     },
     {
@@ -132,48 +209,125 @@
       "results": [
         {
           "name": "Decision tree",
-          "accuracy": 56.53710247349824
+          "accuracy": 56.53710247349824,
+          "metrics": {
+            "accuracy": 56.53710247349824,
+            "precision": 27.76435614932995,
+            "recall": 27.955189054200254,
+            "f1": 27.780642846266534,
+            "balancedAccuracy": 27.955189054200254
+          }
         },
         {
           "name": "Logistic regression",
-          "accuracy": 56.25441696113074
+          "accuracy": 56.25441696113074,
+          "metrics": {
+            "accuracy": 56.25441696113074,
+            "precision": 38.6135437422842,
+            "recall": 31.60899702791798,
+            "f1": 32.56459464297982,
+            "balancedAccuracy": 31.60899702791798
+          }
         },
         {
           "name": "K-nearest neighbors (k=5)",
-          "accuracy": 55.75971731448763
+          "accuracy": 55.75971731448763,
+          "metrics": {
+            "accuracy": 55.75971731448763,
+            "precision": 29.197054446914667,
+            "recall": 27.30084948616826,
+            "f1": 27.636125917888222,
+            "balancedAccuracy": 27.30084948616826
+          }
         },
         {
           "name": "Linear SVM",
-          "accuracy": 54.77031802120141
+          "accuracy": 54.77031802120141,
+          "metrics": {
+            "accuracy": 54.77031802120141,
+            "precision": 26.314199483782257,
+            "recall": 23.710551459529746,
+            "f1": 23.175207635449894,
+            "balancedAccuracy": 23.710551459529746
+          }
         },
         {
           "name": "Random forest",
-          "accuracy": 54.487632508833926
+          "accuracy": 54.487632508833926,
+          "metrics": {
+            "accuracy": 54.487632508833926,
+            "precision": 26.505713148858305,
+            "recall": 23.0785807947919,
+            "f1": 22.19785116271117,
+            "balancedAccuracy": 23.0785807947919
+          }
         },
         {
           "name": "K-nearest neighbors (k=3)",
-          "accuracy": 54.13427561837456
+          "accuracy": 54.13427561837456,
+          "metrics": {
+            "accuracy": 54.13427561837456,
+            "precision": 30.081562058968053,
+            "recall": 29.40915482525966,
+            "f1": 29.616914957357853,
+            "balancedAccuracy": 29.40915482525966
+          }
         },
         {
           "name": "Gaussian Naive Bayes",
-          "accuracy": 53.49823321554771
+          "accuracy": 53.49823321554771,
+          "metrics": {
+            "accuracy": 53.49823321554771,
+            "precision": 30.23446816721524,
+            "recall": 31.305204902153168,
+            "f1": 30.55974260879934,
+            "balancedAccuracy": 31.305204902153168
+          }
         },
         {
           "name": "AdaBoost (stumps)",
-          "accuracy": 48.0565371024735
+          "accuracy": 48.0565371024735,
+          "metrics": {
+            "accuracy": 48.0565371024735,
+            "precision": 25.11574220867974,
+            "recall": 25.291741578705146,
+            "f1": 25.17621062415295,
+            "balancedAccuracy": 25.291741578705146
+          }
         },
         {
           "name": "Majority baseline",
-          "accuracy": 42.75618374558304
+          "accuracy": 42.75618374558304,
+          "metrics": {
+            "accuracy": 42.75618374558304,
+            "precision": 7.126030624263839,
+            "recall": 16.666666666666664,
+            "f1": 9.983498349834983,
+            "balancedAccuracy": 16.666666666666664
+          }
         },
         {
           "name": "Nearest centroid",
-          "accuracy": 34.55830388692579
+          "accuracy": 34.55830388692579,
+          "metrics": {
+            "accuracy": 34.55830388692579,
+            "precision": 27.40058597057482,
+            "recall": 34.5078887787997,
+            "f1": 23.49649996164221,
+            "balancedAccuracy": 34.5078887787997
+          }
         }
       ],
       "bestModel": {
         "name": "Decision tree",
-        "accuracy": 56.53710247349824
+        "accuracy": 56.53710247349824,
+        "metrics": {
+          "accuracy": 56.53710247349824,
+          "precision": 27.76435614932995,
+          "recall": 27.955189054200254,
+          "f1": 27.780642846266534,
+          "balancedAccuracy": 27.955189054200254
+        }
       }
     },
     {
@@ -205,48 +359,125 @@
       "results": [
         {
           "name": "K-nearest neighbors (k=5)",
-          "accuracy": 79.97448979591837
+          "accuracy": 79.97448979591837,
+          "metrics": {
+            "accuracy": 79.97448979591837,
+            "precision": 79.73230286738351,
+            "recall": 78.52326682471138,
+            "f1": 78.94949266922855,
+            "balancedAccuracy": 78.52326682471138
+          }
         },
         {
           "name": "Linear SVM",
-          "accuracy": 79.97448979591837
+          "accuracy": 79.97448979591837,
+          "metrics": {
+            "accuracy": 79.97448979591837,
+            "precision": 79.73230286738351,
+            "recall": 78.52326682471138,
+            "f1": 78.94949266922855,
+            "balancedAccuracy": 78.52326682471138
+          }
         },
         {
           "name": "AdaBoost (stumps)",
-          "accuracy": 79.59183673469387
+          "accuracy": 79.59183673469387,
+          "metrics": {
+            "accuracy": 79.59183673469387,
+            "precision": 78.95709036977112,
+            "recall": 78.84663169983143,
+            "f1": 78.89963195467726,
+            "balancedAccuracy": 78.84663169983143
+          }
         },
         {
           "name": "Decision tree",
-          "accuracy": 79.46428571428571
+          "accuracy": 79.46428571428571,
+          "metrics": {
+            "accuracy": 79.46428571428571,
+            "precision": 79.39047971109278,
+            "recall": 77.76505510298651,
+            "f1": 78.2809416226317,
+            "balancedAccuracy": 77.76505510298651
+          }
         },
         {
           "name": "Logistic regression",
-          "accuracy": 79.33673469387756
+          "accuracy": 79.33673469387756,
+          "metrics": {
+            "accuracy": 79.33673469387756,
+            "precision": 78.74550485034295,
+            "recall": 78.39801750132636,
+            "f1": 78.55159788974527,
+            "balancedAccuracy": 78.39801750132636
+          }
         },
         {
           "name": "Random forest",
-          "accuracy": 78.4438775510204
+          "accuracy": 78.4438775510204,
+          "metrics": {
+            "accuracy": 78.4438775510204,
+            "precision": 80.55807696048238,
+            "recall": 75.32185382430173,
+            "f1": 76.15292823884508,
+            "balancedAccuracy": 75.32185382430173
+          }
         },
         {
           "name": "Gaussian Naive Bayes",
-          "accuracy": 76.91326530612244
+          "accuracy": 76.91326530612244,
+          "metrics": {
+            "accuracy": 76.91326530612244,
+            "precision": 76.34812599994754,
+            "recall": 76.98602445887592,
+            "f1": 76.50778830124145,
+            "balancedAccuracy": 76.98602445887592
+          }
         },
         {
           "name": "K-nearest neighbors (k=3)",
-          "accuracy": 76.78571428571429
+          "accuracy": 76.78571428571429,
+          "metrics": {
+            "accuracy": 76.78571428571429,
+            "precision": 76.17074095783194,
+            "recall": 75.48739783617523,
+            "f1": 75.75032460248941,
+            "balancedAccuracy": 75.48739783617523
+          }
         },
         {
           "name": "Nearest centroid",
-          "accuracy": 76.4030612244898
+          "accuracy": 76.4030612244898,
+          "metrics": {
+            "accuracy": 76.4030612244898,
+            "precision": 75.6779526096532,
+            "recall": 75.99611827834227,
+            "f1": 75.80759498738172,
+            "balancedAccuracy": 75.99611827834227
+          }
         },
         {
           "name": "Majority baseline",
-          "accuracy": 58.80102040816326
+          "accuracy": 58.80102040816326,
+          "metrics": {
+            "accuracy": 58.80102040816326,
+            "precision": 29.40051020408163,
+            "recall": 50,
+            "f1": 37.028112449799195,
+            "balancedAccuracy": 50
+          }
         }
       ],
       "bestModel": {
         "name": "K-nearest neighbors (k=5)",
-        "accuracy": 79.97448979591837
+        "accuracy": 79.97448979591837,
+        "metrics": {
+          "accuracy": 79.97448979591837,
+          "precision": 79.73230286738351,
+          "recall": 78.52326682471138,
+          "f1": 78.94949266922855,
+          "balancedAccuracy": 78.52326682471138
+        }
       }
     },
     {
@@ -278,48 +509,125 @@
       "results": [
         {
           "name": "K-nearest neighbors (k=3)",
-          "accuracy": 99.4186046511628
+          "accuracy": 99.4186046511628,
+          "metrics": {
+            "accuracy": 99.4186046511628,
+            "precision": 99.29760996694635,
+            "recall": 99.5118845500849,
+            "f1": 99.40243998542117,
+            "balancedAccuracy": 99.5118845500849
+          }
         },
         {
           "name": "K-nearest neighbors (k=5)",
-          "accuracy": 99.4186046511628
+          "accuracy": 99.4186046511628,
+          "metrics": {
+            "accuracy": 99.4186046511628,
+            "precision": 99.29760996694635,
+            "recall": 99.5118845500849,
+            "f1": 99.40243998542117,
+            "balancedAccuracy": 99.5118845500849
+          }
         },
         {
           "name": "Logistic regression",
-          "accuracy": 98.83720930232558
+          "accuracy": 98.83720930232558,
+          "metrics": {
+            "accuracy": 98.83720930232558,
+            "precision": 98.85313691283841,
+            "recall": 98.53149239322215,
+            "f1": 98.688576645233,
+            "balancedAccuracy": 98.53149239322215
+          }
         },
         {
           "name": "Linear SVM",
-          "accuracy": 98.83720930232558
+          "accuracy": 98.83720930232558,
+          "metrics": {
+            "accuracy": 98.83720930232558,
+            "precision": 98.85313691283841,
+            "recall": 98.53149239322215,
+            "f1": 98.688576645233,
+            "balancedAccuracy": 98.53149239322215
+          }
         },
         {
           "name": "AdaBoost (stumps)",
-          "accuracy": 97.38372093023256
+          "accuracy": 97.38372093023256,
+          "metrics": {
+            "accuracy": 97.38372093023256,
+            "precision": 96.89076382230745,
+            "recall": 97.43500116515197,
+            "f1": 97.15244047111456,
+            "balancedAccuracy": 97.43500116515197
+          }
         },
         {
           "name": "Nearest centroid",
-          "accuracy": 96.22093023255815
+          "accuracy": 96.22093023255815,
+          "metrics": {
+            "accuracy": 96.22093023255815,
+            "precision": 95.13302034428796,
+            "recall": 95.74511468424382,
+            "f1": 95.42303792700616,
+            "balancedAccuracy": 95.74511468424382
+          }
         },
         {
           "name": "Decision tree",
-          "accuracy": 95.34883720930233
+          "accuracy": 95.34883720930233,
+          "metrics": {
+            "accuracy": 95.34883720930233,
+            "precision": 94.2982456140351,
+            "recall": 94.93866307134059,
+            "f1": 94.58513085993673,
+            "balancedAccuracy": 94.93866307134059
+          }
         },
         {
           "name": "Random forest",
-          "accuracy": 90.11627906976744
+          "accuracy": 90.11627906976744,
+          "metrics": {
+            "accuracy": 90.11627906976744,
+            "precision": 91.12586801060885,
+            "recall": 84.36740570591566,
+            "f1": 86.19582926034539,
+            "balancedAccuracy": 84.36740570591566
+          }
         },
         {
           "name": "Gaussian Naive Bayes",
-          "accuracy": 84.01162790697676
+          "accuracy": 84.01162790697676,
+          "metrics": {
+            "accuracy": 84.01162790697676,
+            "precision": 84.87034850671215,
+            "recall": 87.93859649122807,
+            "f1": 83.02310618133912,
+            "balancedAccuracy": 87.93859649122807
+          }
         },
         {
           "name": "Majority baseline",
-          "accuracy": 44.18604651162791
+          "accuracy": 44.18604651162791,
+          "metrics": {
+            "accuracy": 44.18604651162791,
+            "precision": 14.728682170542637,
+            "recall": 33.33333333333333,
+            "f1": 20.43010752688172,
+            "balancedAccuracy": 33.33333333333333
+          }
         }
       ],
       "bestModel": {
         "name": "K-nearest neighbors (k=3)",
-        "accuracy": 99.4186046511628
+        "accuracy": 99.4186046511628,
+        "metrics": {
+          "accuracy": 99.4186046511628,
+          "precision": 99.29760996694635,
+          "recall": 99.5118845500849,
+          "f1": 99.40243998542117,
+          "balancedAccuracy": 99.5118845500849
+        }
       }
     },
     {
@@ -351,40 +659,103 @@
       "results": [
         {
           "name": "Logistic regression",
-          "accuracy": 94.5945945945946
+          "accuracy": 94.5945945945946,
+          "metrics": {
+            "accuracy": 94.5945945945946,
+            "precision": 94.61224489795917,
+            "recall": 94.61224489795917,
+            "f1": 94.61224489795917,
+            "balancedAccuracy": 94.61224489795917
+          }
         },
         {
           "name": "Gaussian Naive Bayes",
-          "accuracy": 93.91891891891892
+          "accuracy": 93.91891891891892,
+          "metrics": {
+            "accuracy": 93.91891891891892,
+            "precision": 94.14308176100629,
+            "recall": 93.91836734693877,
+            "f1": 93.98743591454532,
+            "balancedAccuracy": 93.91836734693877
+          }
         },
         {
           "name": "Decision tree",
-          "accuracy": 93.91891891891892
+          "accuracy": 93.91891891891892,
+          "metrics": {
+            "accuracy": 93.91891891891892,
+            "precision": 94.03324189303716,
+            "recall": 93.95918367346937,
+            "f1": 93.91550434606832,
+            "balancedAccuracy": 93.95918367346937
+          }
         },
         {
           "name": "Linear SVM",
-          "accuracy": 91.8918918918919
+          "accuracy": 91.8918918918919,
+          "metrics": {
+            "accuracy": 91.8918918918919,
+            "precision": 91.92593704148325,
+            "recall": 91.93197278911565,
+            "f1": 91.9047619047619,
+            "balancedAccuracy": 91.93197278911565
+          }
         },
         {
           "name": "K-nearest neighbors (k=5)",
-          "accuracy": 91.21621621621621
+          "accuracy": 91.21621621621621,
+          "metrics": {
+            "accuracy": 91.21621621621621,
+            "precision": 91.87931951089845,
+            "recall": 91.19727891156461,
+            "f1": 91.31305898904634,
+            "balancedAccuracy": 91.19727891156461
+          }
         },
         {
           "name": "K-nearest neighbors (k=3)",
-          "accuracy": 89.1891891891892
+          "accuracy": 89.1891891891892,
+          "metrics": {
+            "accuracy": 89.1891891891892,
+            "precision": 89.82919254658385,
+            "recall": 89.18367346938774,
+            "f1": 89.35451837140019,
+            "balancedAccuracy": 89.18367346938774
+          }
         },
         {
           "name": "Nearest centroid",
-          "accuracy": 83.78378378378379
+          "accuracy": 83.78378378378379,
+          "metrics": {
+            "accuracy": 83.78378378378379,
+            "precision": 84.26582610979774,
+            "recall": 83.80952380952381,
+            "f1": 83.97435897435898,
+            "balancedAccuracy": 83.80952380952381
+          }
         },
         {
           "name": "Majority baseline",
-          "accuracy": 33.108108108108105
+          "accuracy": 33.108108108108105,
+          "metrics": {
+            "accuracy": 33.108108108108105,
+            "precision": 21.825396825396826,
+            "recall": 32.7891156462585,
+            "f1": 23.478482302011713,
+            "balancedAccuracy": 32.7891156462585
+          }
         }
       ],
       "bestModel": {
         "name": "Logistic regression",
-        "accuracy": 94.5945945945946
+        "accuracy": 94.5945945945946,
+        "metrics": {
+          "accuracy": 94.5945945945946,
+          "precision": 94.61224489795917,
+          "recall": 94.61224489795917,
+          "f1": 94.61224489795917,
+          "balancedAccuracy": 94.61224489795917
+        }
       }
     },
     {
@@ -416,48 +787,125 @@
       "results": [
         {
           "name": "Logistic regression",
-          "accuracy": 77.34375
+          "accuracy": 77.34375,
+          "metrics": {
+            "accuracy": 77.34375,
+            "precision": 75.74317904167232,
+            "recall": 72.64477611940299,
+            "f1": 73.63636363636364,
+            "balancedAccuracy": 72.64477611940299
+          }
         },
         {
           "name": "Linear SVM",
-          "accuracy": 76.82291666666666
+          "accuracy": 76.82291666666666,
+          "metrics": {
+            "accuracy": 76.82291666666666,
+            "precision": 75.69444444444444,
+            "recall": 71.20597014925374,
+            "f1": 72.38079844835946,
+            "balancedAccuracy": 71.20597014925374
+          }
         },
         {
           "name": "Gaussian Naive Bayes",
-          "accuracy": 74.609375
+          "accuracy": 74.609375,
+          "metrics": {
+            "accuracy": 74.609375,
+            "precision": 72.06012062266085,
+            "recall": 70.71791044776118,
+            "f1": 71.23623128559218,
+            "balancedAccuracy": 70.71791044776118
+          }
         },
         {
           "name": "AdaBoost (stumps)",
-          "accuracy": 73.56770833333334
+          "accuracy": 73.56770833333334,
+          "metrics": {
+            "accuracy": 73.56770833333334,
+            "precision": 70.96397835523179,
+            "recall": 68.70597014925373,
+            "f1": 69.41469587138414,
+            "balancedAccuracy": 68.70597014925373
+          }
         },
         {
           "name": "K-nearest neighbors (k=5)",
-          "accuracy": 73.30729166666666
+          "accuracy": 73.30729166666666,
+          "metrics": {
+            "accuracy": 73.30729166666666,
+            "precision": 70.59489036080141,
+            "recall": 68.67910447761194,
+            "f1": 69.31562381235443,
+            "balancedAccuracy": 68.67910447761194
+          }
         },
         {
           "name": "Nearest centroid",
-          "accuracy": 72.13541666666666
+          "accuracy": 72.13541666666666,
+          "metrics": {
+            "accuracy": 72.13541666666666,
+            "precision": 69.88795518207283,
+            "recall": 70.98208955223882,
+            "f1": 70.23622389476049,
+            "balancedAccuracy": 70.98208955223882
+          }
         },
         {
           "name": "Random forest",
-          "accuracy": 71.09375
+          "accuracy": 71.09375,
+          "metrics": {
+            "accuracy": 71.09375,
+            "precision": 70.18474344008527,
+            "recall": 61.87164179104479,
+            "f1": 61.85259766411598,
+            "balancedAccuracy": 61.87164179104479
+          }
         },
         {
           "name": "K-nearest neighbors (k=3)",
-          "accuracy": 70.96354166666666
+          "accuracy": 70.96354166666666,
+          "metrics": {
+            "accuracy": 70.96354166666666,
+            "precision": 67.75238987346007,
+            "recall": 65.84029850746269,
+            "f1": 66.40136541536289,
+            "balancedAccuracy": 65.84029850746269
+          }
         },
         {
           "name": "Decision tree",
-          "accuracy": 69.921875
+          "accuracy": 69.921875,
+          "metrics": {
+            "accuracy": 69.921875,
+            "precision": 66.8875731682702,
+            "recall": 66.85820895522387,
+            "f1": 66.8727534148095,
+            "balancedAccuracy": 66.85820895522387
+          }
         },
         {
           "name": "Majority baseline",
-          "accuracy": 65.10416666666666
+          "accuracy": 65.10416666666666,
+          "metrics": {
+            "accuracy": 65.10416666666666,
+            "precision": 32.55208333333333,
+            "recall": 50,
+            "f1": 39.43217665615142,
+            "balancedAccuracy": 50
+          }
         }
       ],
       "bestModel": {
         "name": "Logistic regression",
-        "accuracy": 77.34375
+        "accuracy": 77.34375,
+        "metrics": {
+          "accuracy": 77.34375,
+          "precision": 75.74317904167232,
+          "recall": 72.64477611940299,
+          "f1": 73.63636363636364,
+          "balancedAccuracy": 72.64477611940299
+        }
       }
     }
   ]

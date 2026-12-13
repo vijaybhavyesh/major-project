@@ -526,3 +526,42 @@ export function kFolds(n, foldCount = 5) {
   for (let i = 0; i < n; i++) folds[i % foldCount].push(i)
   return folds
 }
+
+// Pooled out-of-fold metrics. Classification returns percentage points;
+// regression returns raw units. Macro averages treat every class equally,
+// which matters on imbalanced targets where plain accuracy flatters.
+export function computeMetrics(task, yTrue, yPred) {
+  const n = yTrue.length
+  if (!n) return task === 'regression' ? { mae: 0, rmse: 0, r2: 0 } : { accuracy: 0, precision: 0, recall: 0, f1: 0, balancedAccuracy: 0 }
+  if (task === 'regression') {
+    const yt = yTrue.map(Number), yp = yPred.map(Number)
+    const mean = yt.reduce((s, v) => s + v, 0) / n
+    let absSum = 0, sqRes = 0, sqTot = 0
+    yt.forEach((v, i) => { const d = v - yp[i]; absSum += Math.abs(d); sqRes += d * d; sqTot += (v - mean) ** 2 })
+    return { mae: absSum / n, rmse: Math.sqrt(sqRes / n), r2: sqTot ? 1 - sqRes / sqTot : 0 }
+  }
+  const classes = [...new Set([...yTrue, ...yPred])].sort()
+  const tp = Object.fromEntries(classes.map(c => [c, 0]))
+  const fp = Object.fromEntries(classes.map(c => [c, 0]))
+  const fn = Object.fromEntries(classes.map(c => [c, 0]))
+  let correct = 0
+  yTrue.forEach((t, i) => {
+    const p = yPred[i]
+    if (String(p) === String(t)) { correct++; tp[t]++ } else { fp[p]++; fn[t]++ }
+  })
+  let precisionSum = 0, recallSum = 0, f1Sum = 0
+  classes.forEach(c => {
+    const precision = tp[c] + fp[c] ? tp[c] / (tp[c] + fp[c]) : 0
+    const recall = tp[c] + fn[c] ? tp[c] / (tp[c] + fn[c]) : 0
+    precisionSum += precision; recallSum += recall
+    f1Sum += precision + recall ? 2 * precision * recall / (precision + recall) : 0
+  })
+  const k = classes.length
+  return {
+    accuracy: correct / n * 100,
+    precision: precisionSum / k * 100,
+    recall: recallSum / k * 100,
+    f1: f1Sum / k * 100,
+    balancedAccuracy: recallSum / k * 100,
+  }
+}

@@ -6,7 +6,7 @@
 // Run: node scripts/build-library.mjs
 import { readFileSync, writeFileSync } from 'node:fs'
 import Papa from 'papaparse'
-import { kFolds, modelPool, prepareFold, runModel, stratifiedFolds } from '../src/models.js'
+import { computeMetrics, kFolds, modelPool, prepareFold, runModel, stratifiedFolds } from '../src/models.js'
 
 const LIBRARY = [
   { id: 'wine-white', file: 'wine-quality-white.csv', name: 'Wine Quality (white)', source: 'UCI ML Repository', target: 'quality' },
@@ -58,17 +58,18 @@ function benchmark(rows, columns, target) {
   }
   const folds = pool.task === 'regression' ? kFolds(y.length, foldCount) : stratifiedFolds(y, foldCount)
   const results = pool.names.map((name, mi) => {
-    let correct = 0, errorSum = 0, tested = 0
+    let tested = 0
+    const yTrueAll = [], yPredAll = []
     folds.forEach((test, fi) => {
       const testSet = new Set(test)
       const train = y.map((_, i) => i).filter(i => !testSet.has(i))
       const fold = prepareFold(rows, columns, target, train, test)
       const foldClasses = [...new Set(fold.ytr)].sort()
       const { predictions } = runModel(name, { Xtr: fold.Xtr, ytr: fold.ytr, Xte: fold.Xte, scaleXtr: fold.scale(fold.Xtr), scaleXte: fold.scale(fold.Xte), classes: foldClasses, seed: 12345 + mi * 1000 + fi }, pool.task)
-      if (pool.task === 'regression') predictions.forEach((v, i) => { errorSum += Math.abs(Number(v) - Number(fold.yte[i])); tested++ })
-      else predictions.forEach((v, i) => { if (String(v) === fold.yte[i]) correct++; tested++ })
+      predictions.forEach((v, i) => { yPredAll.push(v); yTrueAll.push(fold.yte[i]); tested++ })
     })
-    return { name, accuracy: pool.task === 'regression' ? errorSum / tested : correct / tested * 100 }
+    const metrics = computeMetrics(pool.task, yTrueAll, yPredAll)
+    return { name, accuracy: pool.task === 'regression' ? metrics.mae : metrics.accuracy, metrics }
   })
   return results.sort(pool.task === 'regression' ? (a, b) => a.accuracy - b.accuracy : (a, b) => b.accuracy - a.accuracy)
 }
